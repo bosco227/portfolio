@@ -4,6 +4,11 @@ import { translations } from "./translations/translations";
 import { useContext, useMemo, useState } from "react";
 
 const projectSource = [
+  { key: "domBosco", title: "Auto Molas Dom Bosco", group: "institutional", tech: ["Next.js", "React", "TypeScript"], link: "https://www.automolasdombosco.com.br/", image: "/dom-bosco.jpg", width: 1000, height: 562 },
+  { key: "ged", title: "GED Educação Municipal", group: "product", tech: ["Netlify"], link: "https://ornate-biscochitos-00220d.netlify.app/" },
+  { key: "dbDindim", title: "DB Dindim Gourmet · Déborah", group: "product", tech: ["React", "Vite", "JavaScript"], link: "https://db-dindins.vercel.app/", image: "/db-dindim.jpg", width: 907, height: 1000 },
+  { key: "rebeca", title: "Juliette · Terapeuta", group: "institutional", tech: ["React", "Vite", "Tailwind CSS"], link: "https://julietteterapeuta.vercel.app/", image: "/juliette-terapeuta.jpg", width: 730, height: 1000 },
+  { key: "sarah", title: "Sarah + Bosco", group: "experience", tech: ["React", "Vite", "JavaScript"], link: "https://sarah-blond-eight.vercel.app/", image: "/sarah-bosco.jpg", width: 1000, height: 1000 },
   { key: "lumina", title: "Lumina", group: "product", tech: ["Next.js", "React", "TypeScript", "Web APIs"], link: "https://lumina-eta-roan.vercel.app/", image: "/lumina.png", width: 1280, height: 720 },
   { key: "cmdca", title: "CMDCA Itaitinga", group: "institutional", tech: ["Next.js", "React", "TypeScript", "SEO"], link: "https://cmdca-blue.vercel.app/", image: "/cmdca.jpg", width: 1280, height: 672 },
   { key: "pokerzin", title: "Pokerzin", group: "experience", tech: ["Next.js", "TypeScript", "Game Logic", "Local Storage"], link: "https://pokerzin-weld.vercel.app/", image: "/pokerzin.jpg", width: 1280, height: 672 },
@@ -18,9 +23,9 @@ const projectSource = [
 ];
 
 const ui = {
-  pt: { all: "Todos", product: "Produto", institutional: "Institucional", experience: "Experiência", focus: "Caso em foco", open: "Abrir ao vivo", preview: "Interface do projeto" },
-  en: { all: "All", product: "Product", institutional: "Institutional", experience: "Experience", focus: "Featured case", open: "Open live", preview: "Project interface" },
-  es: { all: "Todos", product: "Producto", institutional: "Institucional", experience: "Experiencia", focus: "Caso destacado", open: "Abrir en vivo", preview: "Interfaz del proyecto" },
+  pt: { all: "Todos", product: "Produto", institutional: "Institucional", experience: "Experiência", focus: "Caso em foco", open: "Abrir ao vivo", preview: "Imagem do projeto" },
+  en: { all: "All", product: "Product", institutional: "Institutional", experience: "Experience", focus: "Featured case", open: "Open live", preview: "Project image" },
+  es: { all: "Todos", product: "Producto", institutional: "Institucional", experience: "Experiencia", focus: "Caso destacado", open: "Abrir en vivo", preview: "Imagen del proyecto" },
 };
 
 export default function Projects() {
@@ -28,7 +33,7 @@ export default function Projects() {
   const t = translations[language];
   const labels = ui[language];
   const [filter, setFilter] = useState("all");
-  const [selectedKey, setSelectedKey] = useState("lumina");
+  const [selectedKey, setSelectedKey] = useState(projectSource[0].key);
   const projects = useMemo(() => projectSource.map((project) => ({ ...project, type: t.projectTypes[project.key], desc: t.projectDescriptions[project.key] })), [t]);
   const visibleProjects = filter === "all" ? projects : projects.filter((project) => project.group === filter);
   const selected = projects.find((project) => project.key === selectedKey) || projects[0];
@@ -65,7 +70,9 @@ export default function Projects() {
       </div>
 
       <Motion.div id="featured-case" className="featured-case" key={selected.key} initial={{ opacity: 0.35, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3 }}>
-        <div className="featured-media"><img src={selected.image} width={selected.width} height={selected.height} alt={`${labels.preview} ${selected.title}`} /></div>
+        {selected.image && (
+          <div className="featured-media"><img src={selected.image} width={selected.width} height={selected.height} alt={`${labels.preview} ${selected.title}`} /></div>
+        )}
         <div className="featured-copy">
           <p className="eyebrow">{labels.focus} // {selected.type}</p>
           <h2>{selected.title}</h2>

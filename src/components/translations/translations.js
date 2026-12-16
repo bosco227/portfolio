@@ -41,6 +41,11 @@ export const translations = {
     goalText:
       "Busco oportunidades para crescer como desenvolvedor e contribuir em projetos reais.",
     projectTypes: {
+      domBosco: "Site institucional e catálogo",
+      ged: "Sistema de gestão documental",
+      dbDindim: "Cardápio digital",
+      rebeca: "Site profissional",
+      sarah: "Site pessoal",
       ordemEterna: "Landing page para comunidade gamer",
       codiceDaForca: "Plataforma editorial temática",
       lumina: "Ferramenta web para prototipação",
@@ -117,6 +122,11 @@ export const translations = {
       ],
     },
     projectDescriptions: {
+      domBosco: "Site da Auto Molas Dom Bosco com catálogo de peças, serviços de oficina e consulta de disponibilidade pelo WhatsApp.",
+      ged: "Sistema de gestão eletrônica de documentos para a educação municipal.",
+      dbDindim: "Cardápio de dindins artesanais com seleção de sabores, sacola e envio do pedido pelo WhatsApp.",
+      rebeca: "Página de apresentação da terapeuta Juliette, com informações sobre os atendimentos e agendamento pelo WhatsApp.",
+      sarah: "Site pessoal que reúne fotos e lembranças da história de Sarah e Bosco.",
       ordemEterna:
         "Landing page autoral para uma comunidade gamer, inspirada em um império galáctico sombrio e construída para apresentar história, valores e recrutamento.",
       codiceDaForca:
@@ -183,6 +193,11 @@ export const translations = {
     goalText:
       "I am looking for opportunities to grow as a developer and contribute to real-world projects.",
     projectTypes: {
+      domBosco: "Business website and catalog",
+      ged: "Document management system",
+      dbDindim: "Digital menu",
+      rebeca: "Professional website",
+      sarah: "Personal website",
       ordemEterna: "Gaming community landing page",
       codiceDaForca: "Themed editorial platform",
       lumina: "Web prototyping tool",
@@ -259,6 +274,11 @@ export const translations = {
       ],
     },
     projectDescriptions: {
+      domBosco: "Website for Auto Molas Dom Bosco featuring a parts catalog, workshop services, and availability inquiries via WhatsApp.",
+      ged: "Electronic document management system for municipal education.",
+      dbDindim: "An artisan frozen dessert menu with flavor selection, a shopping bag, and ordering via WhatsApp.",
+      rebeca: "A website introducing therapist Juliette, with information about her services and booking via WhatsApp.",
+      sarah: "A personal website that brings together photos and memories from Sarah and Bosco's story.",
       ordemEterna:
         "An original landing page for a gaming community, inspired by a dark galactic empire and built to present its history, values, and recruitment.",
       codiceDaForca:
@@ -325,6 +345,11 @@ export const translations = {
     goalText:
       "Busco oportunidades para crecer como desarrollador y contribuir en proyectos reales.",
     projectTypes: {
+      domBosco: "Sitio institucional y catálogo",
+      ged: "Sistema de gestión documental",
+      dbDindim: "Menú digital",
+      rebeca: "Sitio profesional",
+      sarah: "Sitio personal",
       ordemEterna: "Landing page para comunidad gamer",
       codiceDaForca: "Plataforma editorial temática",
       lumina: "Herramienta web de prototipado",
@@ -401,6 +426,11 @@ export const translations = {
       ],
     },
     projectDescriptions: {
+      domBosco: "Sitio de Auto Molas Dom Bosco con catálogo de piezas, servicios de taller y consultas de disponibilidad por WhatsApp.",
+      ged: "Sistema de gestión electrónica de documentos para la educación municipal.",
+      dbDindim: "Menú de helados artesanales con selección de sabores, bolsa de compra y pedidos por WhatsApp.",
+      rebeca: "Sitio de presentación de la terapeuta Juliette, con información sobre sus servicios y reservas por WhatsApp.",
+      sarah: "Sitio personal que reúne fotos y recuerdos de la historia de Sarah y Bosco.",
       ordemEterna:
         "Landing page autoral para una comunidad gamer, inspirada en un imperio galáctico oscuro y creada para presentar su historia, valores y reclutamiento.",
       codiceDaForca:
