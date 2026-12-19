@@ -9,6 +9,7 @@ const projectSource = [
   { key: "dbDindim", title: "DB Dindim Gourmet · Déborah", group: "product", tech: ["React", "Vite", "JavaScript"], link: "https://db-dindins.vercel.app/", image: "/db-dindim.jpg", width: 907, height: 1000 },
   { key: "rebeca", title: "Juliette · Terapeuta", group: "institutional", tech: ["React", "Vite", "Tailwind CSS"], link: "https://julietteterapeuta.vercel.app/", image: "/juliette-terapeuta.jpg", width: 730, height: 1000 },
   { key: "sarah", title: "Sarah + Bosco", group: "experience", tech: ["React", "Vite", "JavaScript"], link: "https://sarah-blond-eight.vercel.app/", image: "/sarah-bosco.jpg", width: 1000, height: 1000 },
+  { key: "zabumbalaio", title: "Zabumbalaio", group: "experience", tech: ["Vite"], link: "https://zabumbalaio.vercel.app/", image: "/zabumbalaio.jpg", width: 1280, height: 800 },
   { key: "lumina", title: "Lumina", group: "product", tech: ["Next.js", "React", "TypeScript", "Web APIs"], link: "https://lumina-eta-roan.vercel.app/", image: "/lumina.png", width: 1280, height: 720 },
   { key: "cmdca", title: "CMDCA Itaitinga", group: "institutional", tech: ["Next.js", "React", "TypeScript", "SEO"], link: "https://cmdca-blue.vercel.app/", image: "/cmdca.jpg", width: 1280, height: 672 },
   { key: "pokerzin", title: "Pokerzin", group: "experience", tech: ["Next.js", "TypeScript", "Game Logic", "Local Storage"], link: "https://pokerzin-weld.vercel.app/", image: "/pokerzin.jpg", width: 1280, height: 672 },

@@ -46,6 +46,7 @@ export const translations = {
       dbDindim: "Cardápio digital",
       rebeca: "Site profissional",
       sarah: "Site pessoal",
+      zabumbalaio: "Site de projeto musical",
       ordemEterna: "Landing page para comunidade gamer",
       codiceDaForca: "Plataforma editorial temática",
       lumina: "Ferramenta web para prototipação",
@@ -127,6 +128,7 @@ export const translations = {
       dbDindim: "Cardápio de dindins artesanais com seleção de sabores, sacola e envio do pedido pelo WhatsApp.",
       rebeca: "Página de apresentação da terapeuta Juliette, com informações sobre os atendimentos e agendamento pelo WhatsApp.",
       sarah: "Site pessoal que reúne fotos e lembranças da história de Sarah e Bosco.",
+      zabumbalaio: "Site do Zabumbalaio, projeto de música regional cearense que nasceu do reencontro de Marcão e José Rodrigues.",
       ordemEterna:
         "Landing page autoral para uma comunidade gamer, inspirada em um império galáctico sombrio e construída para apresentar história, valores e recrutamento.",
       codiceDaForca:
@@ -198,6 +200,7 @@ export const translations = {
       dbDindim: "Digital menu",
       rebeca: "Professional website",
       sarah: "Personal website",
+      zabumbalaio: "Music project website",
       ordemEterna: "Gaming community landing page",
       codiceDaForca: "Themed editorial platform",
       lumina: "Web prototyping tool",
@@ -279,6 +282,7 @@ export const translations = {
       dbDindim: "An artisan frozen dessert menu with flavor selection, a shopping bag, and ordering via WhatsApp.",
       rebeca: "A website introducing therapist Juliette, with information about her services and booking via WhatsApp.",
       sarah: "A personal website that brings together photos and memories from Sarah and Bosco's story.",
+      zabumbalaio: "Website for Zabumbalaio, a regional music project from Ceará born from the reunion of Marcão and José Rodrigues.",
       ordemEterna:
         "An original landing page for a gaming community, inspired by a dark galactic empire and built to present its history, values, and recruitment.",
       codiceDaForca:
@@ -350,6 +354,7 @@ export const translations = {
       dbDindim: "Menú digital",
       rebeca: "Sitio profesional",
       sarah: "Sitio personal",
+      zabumbalaio: "Sitio de proyecto musical",
       ordemEterna: "Landing page para comunidad gamer",
       codiceDaForca: "Plataforma editorial temática",
       lumina: "Herramienta web de prototipado",
@@ -431,6 +436,7 @@ export const translations = {
       dbDindim: "Menú de helados artesanales con selección de sabores, bolsa de compra y pedidos por WhatsApp.",
       rebeca: "Sitio de presentación de la terapeuta Juliette, con información sobre sus servicios y reservas por WhatsApp.",
       sarah: "Sitio personal que reúne fotos y recuerdos de la historia de Sarah y Bosco.",
+      zabumbalaio: "Sitio de Zabumbalaio, un proyecto de música regional de Ceará que nació del reencuentro de Marcão y José Rodrigues.",
       ordemEterna:
         "Landing page autoral para una comunidad gamer, inspirada en un imperio galáctico oscuro y creada para presentar su historia, valores y reclutamiento.",
       codiceDaForca:
