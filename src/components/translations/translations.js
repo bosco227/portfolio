@@ -41,6 +41,7 @@ export const translations = {
     goalText:
       "Busco oportunidades para crescer como desenvolvedor e contribuir em projetos reais.",
     projectTypes: {
+      mare: "Laboratório de neuroevolução",
       domBosco: "Site institucional e catálogo",
       ged: "Sistema de gestão documental",
       dbDindim: "Cardápio digital",
@@ -123,6 +124,7 @@ export const translations = {
       ],
     },
     projectDescriptions: {
+      mare: "Simulador de ecossistema em Python com redes neurais, seleção dos indivíduos mais bem pontuados, métricas por geração e exportação CSV. Versão interativa no navegador.",
       domBosco: "Site da Auto Molas Dom Bosco com catálogo de peças, serviços de oficina e consulta de disponibilidade pelo WhatsApp.",
       ged: "Sistema de gestão eletrônica de documentos para a educação municipal.",
       dbDindim: "Cardápio de dindins artesanais com seleção de sabores, sacola e envio do pedido pelo WhatsApp.",
@@ -195,6 +197,7 @@ export const translations = {
     goalText:
       "I am looking for opportunities to grow as a developer and contribute to real-world projects.",
     projectTypes: {
+      mare: "Neuroevolution lab",
       domBosco: "Business website and catalog",
       ged: "Document management system",
       dbDindim: "Digital menu",
@@ -277,6 +280,7 @@ export const translations = {
       ],
     },
     projectDescriptions: {
+      mare: "A Python ecosystem simulator with neural networks, selection of top-performing individuals, generation metrics, and CSV export. Interactive browser demo.",
       domBosco: "Website for Auto Molas Dom Bosco featuring a parts catalog, workshop services, and availability inquiries via WhatsApp.",
       ged: "Electronic document management system for municipal education.",
       dbDindim: "An artisan frozen dessert menu with flavor selection, a shopping bag, and ordering via WhatsApp.",
@@ -349,6 +353,7 @@ export const translations = {
     goalText:
       "Busco oportunidades para crecer como desarrollador y contribuir en proyectos reales.",
     projectTypes: {
+      mare: "Laboratorio de neuroevolución",
       domBosco: "Sitio institucional y catálogo",
       ged: "Sistema de gestión documental",
       dbDindim: "Menú digital",
@@ -431,6 +436,7 @@ export const translations = {
       ],
     },
     projectDescriptions: {
+      mare: "Simulador de ecosistema en Python con redes neuronales, selección de los individuos con mayor puntuación, métricas por generación y exportación CSV. Demo interactiva en el navegador.",
       domBosco: "Sitio de Auto Molas Dom Bosco con catálogo de piezas, servicios de taller y consultas de disponibilidad por WhatsApp.",
       ged: "Sistema de gestión electrónica de documentos para la educación municipal.",
       dbDindim: "Menú de helados artesanales con selección de sabores, bolsa de compra y pedidos por WhatsApp.",
