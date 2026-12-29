@@ -4,6 +4,7 @@ import { translations } from "./translations/translations";
 import { useContext, useMemo, useState } from "react";
 
 const projectSource = [
+  { key: "mare", title: "Maré", group: "experience", tech: ["Python", "Pyodide", "Web Worker", "Pygame"], link: "https://mare-neuroevolucao.vercel.app/", repoLink: "https://github.com/bosco227/mare-neuroevolucao", image: "/mare.png", width: 1200, height: 740 },
   { key: "domBosco", title: "Auto Molas Dom Bosco", group: "institutional", tech: ["Next.js", "React", "TypeScript"], link: "https://www.automolasdombosco.com.br/", image: "/dom-bosco.jpg", width: 1000, height: 562 },
   { key: "ged", title: "GED Educação Municipal", group: "product", tech: ["Netlify"], demoLink: "https://ged-educacao-demo.vercel.app/", link: "https://ornate-biscochitos-00220d.netlify.app/" },
   { key: "dbDindim", title: "DB Dindim Gourmet · Déborah", group: "product", tech: ["React", "Vite", "JavaScript"], link: "https://db-dindins.vercel.app/", image: "/db-dindim.jpg", width: 907, height: 1000 },
@@ -24,9 +25,9 @@ const projectSource = [
 ];
 
 const ui = {
-  pt: { all: "Todos", product: "Produto", institutional: "Institucional", experience: "Experiência", focus: "Caso em foco", open: "Abrir ao vivo", demo: "Abrir demonstração", preview: "Imagem do projeto" },
-  en: { all: "All", product: "Product", institutional: "Institutional", experience: "Experience", focus: "Featured case", open: "Open live", demo: "Open demo", preview: "Project image" },
-  es: { all: "Todos", product: "Producto", institutional: "Institucional", experience: "Experiencia", focus: "Caso destacado", open: "Abrir en vivo", demo: "Abrir demostración", preview: "Imagen del proyecto" },
+  pt: { all: "Todos", product: "Produto", institutional: "Institucional", experience: "Experiência", focus: "Caso em foco", open: "Abrir ao vivo", demo: "Abrir demonstração", code: "Código no GitHub", preview: "Imagem do projeto" },
+  en: { all: "All", product: "Product", institutional: "Institutional", experience: "Experience", focus: "Featured case", open: "Open live", demo: "Open demo", code: "Source on GitHub", preview: "Project image" },
+  es: { all: "Todos", product: "Producto", institutional: "Institucional", experience: "Experiencia", focus: "Caso destacado", open: "Abrir en vivo", demo: "Abrir demostración", code: "Código en GitHub", preview: "Imagen del proyecto" },
 };
 
 export default function Projects() {
@@ -79,11 +80,14 @@ export default function Projects() {
           <h2>{selected.title}</h2>
           <p className="lead">{selected.desc}</p>
           <div className="tag-list" aria-label={t.caseHighlightsLabel}>{selected.tech.map((tech) => <span key={tech}>{tech}</span>)}</div>
-          <div style={selected.demoLink ? { display: "grid", justifyItems: "start", gap: 12 } : undefined}>
+          <div style={selected.demoLink || selected.repoLink ? { display: "grid", justifyItems: "start", gap: 12 } : undefined}>
             {selected.demoLink && (
               <a href={selected.demoLink} target="_blank" rel="noreferrer" className="button button-primary">{labels.demo}<span aria-hidden="true">↗</span></a>
             )}
-            <a href={selected.link} target="_blank" rel="noreferrer" className="button button-secondary">{labels.open}<span aria-hidden="true">↗</span></a>
+            <a href={selected.link} target="_blank" rel="noreferrer" className={`button ${selected.repoLink ? "button-primary" : "button-secondary"}`}>{labels.open}<span aria-hidden="true">↗</span></a>
+            {selected.repoLink && (
+              <a href={selected.repoLink} target="_blank" rel="noreferrer" className="button button-secondary">{labels.code}<span aria-hidden="true">↗</span></a>
+            )}
           </div>
         </div>
       </Motion.div>
