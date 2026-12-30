@@ -41,6 +41,7 @@ export const translations = {
     goalText:
       "Busco oportunidades para crescer como desenvolvedor e contribuir em projetos reais.",
     projectTypes: {
+      empresasFight: "Simulador de mercado",
       mare: "Laboratório de neuroevolução",
       domBosco: "Site institucional e catálogo",
       ged: "Sistema de gestão documental",
@@ -124,6 +125,7 @@ export const translations = {
       ],
     },
     projectDescriptions: {
+      empresasFight: "Seis empresas controladas por IA disputam clientes. Ajuste preços e salários e acompanhe o impacto no lucro e na satisfação dos funcionários.",
       mare: "Simulador de ecossistema em Python com redes neurais, seleção dos indivíduos mais bem pontuados, métricas por geração e exportação CSV. Versão interativa no navegador.",
       domBosco: "Site da Auto Molas Dom Bosco com catálogo de peças, serviços de oficina e consulta de disponibilidade pelo WhatsApp.",
       ged: "Sistema de gestão eletrônica de documentos para a educação municipal.",
@@ -197,6 +199,7 @@ export const translations = {
     goalText:
       "I am looking for opportunities to grow as a developer and contribute to real-world projects.",
     projectTypes: {
+      empresasFight: "Market simulator",
       mare: "Neuroevolution lab",
       domBosco: "Business website and catalog",
       ged: "Document management system",
@@ -280,6 +283,7 @@ export const translations = {
       ],
     },
     projectDescriptions: {
+      empresasFight: "Six AI-run companies compete for customers. Adjust prices and wages to see how profits and employee satisfaction change.",
       mare: "A Python ecosystem simulator with neural networks, selection of top-performing individuals, generation metrics, and CSV export. Interactive browser demo.",
       domBosco: "Website for Auto Molas Dom Bosco featuring a parts catalog, workshop services, and availability inquiries via WhatsApp.",
       ged: "Electronic document management system for municipal education.",
@@ -353,6 +357,7 @@ export const translations = {
     goalText:
       "Busco oportunidades para crecer como desarrollador y contribuir en proyectos reales.",
     projectTypes: {
+      empresasFight: "Simulador de mercado",
       mare: "Laboratorio de neuroevolución",
       domBosco: "Sitio institucional y catálogo",
       ged: "Sistema de gestión documental",
@@ -436,6 +441,7 @@ export const translations = {
       ],
     },
     projectDescriptions: {
+      empresasFight: "Seis empresas dirigidas por IA compiten por clientes. Ajusta precios y salarios para ver cómo cambian las ganancias y la satisfacción del personal.",
       mare: "Simulador de ecosistema en Python con redes neuronales, selección de los individuos con mayor puntuación, métricas por generación y exportación CSV. Demo interactiva en el navegador.",
       domBosco: "Sitio de Auto Molas Dom Bosco con catálogo de piezas, servicios de taller y consultas de disponibilidad por WhatsApp.",
       ged: "Sistema de gestión electrónica de documentos para la educación municipal.",

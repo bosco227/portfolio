@@ -4,6 +4,7 @@ import { translations } from "./translations/translations";
 import { useContext, useMemo, useState } from "react";
 
 const projectSource = [
+  { key: "empresasFight", title: "Empresas Fight", group: "experience", tech: ["Python", "Pyodide", "JavaScript", "SVG"], link: "https://empresasfight.vercel.app/", image: "/empresas-fight.png", width: 1280, height: 720 },
   { key: "mare", title: "Maré", group: "experience", tech: ["Python", "Pyodide", "Web Worker", "Pygame"], link: "https://mare-neuroevolucao.vercel.app/", repoLink: "https://github.com/bosco227/mare-neuroevolucao", image: "/mare.png", width: 1200, height: 740 },
   { key: "domBosco", title: "Auto Molas Dom Bosco", group: "institutional", tech: ["Next.js", "React", "TypeScript"], link: "https://www.automolasdombosco.com.br/", image: "/dom-bosco.jpg", width: 1000, height: 562 },
   { key: "ged", title: "GED Educação Municipal", group: "product", tech: ["Netlify"], demoLink: "https://ged-educacao-demo.vercel.app/", link: "https://ornate-biscochitos-00220d.netlify.app/" },
